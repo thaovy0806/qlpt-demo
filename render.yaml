@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: qlpt-demo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
